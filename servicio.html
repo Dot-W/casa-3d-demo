@@ -8,7 +8,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#1b133c">
 <title>Tu casa en 3D antes de construirla · Mucho más que un plano</title>
-<meta name="description" content="Mucho más que un plano: con los planos de tu casa armamos un visor 3D que se abre con un link. La casa sobre su terreno con el sol real, imágenes realistas de cada ambiente, recorrido, medidas y capas técnicas orientativas: eléctrica, sanitaria y losa radiante, red y Wi-Fi, seguridad con cámaras y alarma, clima con aires acondicionados y ventiladores, y energía solar. Tres planes.">
+<meta name="description" content="Mucho más que un plano: tu casa en 3D en su terreno, con sol real, imágenes realistas, recorrido, medidas y capas técnicas. Se abre con un link. Tres planes.">
 <link rel="icon" type="image/png" href="promo/favicon.png">
 <link rel="apple-touch-icon" href="promo/favicon.png">
 <!-- Link preview (WhatsApp, Facebook, X). Once the site has its domain: add og:url and make og:image / twitter:image absolute
@@ -690,6 +690,20 @@
     font-size: 13.8px;
     color: var(--muted);
   }
+  /* "Verlo en la demo": the card's layer opened in the demo (a shared view), at the foot of the card */
+  .feat .demo-link {
+    margin: auto 0 0;
+    padding-top: 10px;
+    border-top: 0;
+    font-size: 15px;
+  }
+  .feat .demo-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-weight: 750;
+  }
 
   .feat summary, .req summary {
     display: flex;
@@ -1332,7 +1346,7 @@
       <figure>
         <div class="duo">
           <img src="renders/render-estar-1200.webp" srcset="renders/render-estar-900.webp 900w, renders/render-estar-1200.webp 1200w" sizes="(min-width: 900px) 640px, 100vw" width="1200" height="896" fetchpriority="high" alt="Imagen realista del estar de la casa de ejemplo: muro de TV revestido, sofá claro, lámpara circular y split en la pared.">
-          <img src="promo/terreno.webp" width="1200" height="675" alt="La misma casa en el visor 3D, vista desde arriba sobre su terreno.">
+          <img src="promo/terreno.webp" srcset="promo/terreno-480.webp 480w, promo/terreno-600.webp 600w, promo/terreno.webp 1200w" sizes="(min-width: 900px) 245px, calc(40vw - 13px)" width="1200" height="675" alt="La misma casa en el visor 3D, vista desde arriba sobre su terreno.">
         </div>
         <figcaption>Una imagen realista del estar y, en el recuadro, el visor 3D de la misma casa de ejemplo: una vivienda real.</figcaption>
       </figure>
@@ -1416,7 +1430,7 @@
       </div>
       <div class="feats">
         <article class="feat">
-          <img src="promo/terreno.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Vista aérea en el visor: la casa sobre el relieve del lote, con pasto, arbustos y árboles alrededor, los canteros del frente y los paneles solares en el techo.">
+          <img src="promo/terreno.webp" srcset="promo/terreno-480.webp 480w, promo/terreno-600.webp 600w, promo/terreno.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="675" loading="lazy" decoding="async" alt="Vista aérea en el visor: la casa sobre el relieve del lote, con pasto, arbustos y árboles alrededor, los canteros del frente y los paneles solares en el techo.">
           <div class="body">
             <h3>Terreno y entorno real</h3>
             <p>La casa se apoya sobre el relieve del relevamiento de tu terreno, no sobre un piso plano.</p>
@@ -1424,14 +1438,14 @@
               <summary>Ver el detalle</summary>
               <ul>
                 <li>Relieve armado con los puntos y curvas de nivel del relevamiento.</li>
-                <li>Foto aérea calzada y casas vecinas, con los árboles y postes del relevamiento en su lugar. En la demo pública el entorno se reemplazó por un suelo genérico, para no mostrar dónde queda la casa.</li>
+                <li>Foto aérea calzada y casas vecinas, con los árboles y postes del relevamiento en su lugar. En la demo pública se quitaron la foto aérea y las casas vecinas, para no mostrar dónde queda la casa: el relieve del terreno es el real.</li>
                 <li>Rampa y desniveles con las cotas del relevamiento.</li>
               </ul>
             </details>
           </div>
         </article>
         <article class="feat">
-          <img src="promo/noche.webp" width="1200" height="675" loading="lazy" decoding="async" alt="La casa de ejemplo de noche, vista desde arriba: apliques en las paredes, balizas a los lados del sendero y un ventanal con la luz interior encendida.">
+          <img src="promo/noche.webp" srcset="promo/noche-600.webp 600w, promo/noche.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="675" loading="lazy" decoding="async" alt="La casa de ejemplo de noche, vista desde arriba: apliques en las paredes, balizas a los lados del sendero y un ventanal con la luz interior encendida.">
           <div class="body">
             <h3>Sol y sombras, luz y noche</h3>
             <p>El sol sale y se pone donde corresponde para tu terreno.</p>
@@ -1448,7 +1462,7 @@
           </div>
         </article>
         <article class="feat">
-          <img src="promo/plano.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Modo Plano: el plano aprobado como piso, con muros en 3D y etiquetas con las medidas de cada ambiente.">
+          <img src="promo/plano.webp" srcset="promo/plano-600.webp 600w, promo/plano.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Modo Plano: el plano aprobado como piso, con muros en 3D y una etiqueta con el nombre de cada ambiente.">
           <div class="body">
             <h3>Del plano al 3D, con medidas</h3>
             <p>El plano aprobado queda como piso y los muros se levantan encima, con las aberturas en su lugar.</p>
@@ -1463,7 +1477,7 @@
           </div>
         </article>
         <article class="feat">
-          <img src="promo/medir.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Herramienta Medir en una oficina sin techo: líneas amarillas con el ancho y el largo del ambiente y el ancho de la ventana.">
+          <img src="promo/medir.webp" srcset="promo/medir-600.webp 600w, promo/medir.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Herramienta Medir en una oficina sin techo: líneas amarillas con el ancho y el largo del ambiente y el ancho de la ventana.">
           <div class="body">
             <h3>Medí lo que quieras</h3>
             <p>Medí cualquier cosa punto a punto, con las medidas del modelo según planos.</p>
@@ -1478,7 +1492,7 @@
           </div>
         </article>
         <article class="feat">
-          <img src="promo/interior-1a-persona.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Vista en primera persona dentro de la cocina de la casa de ejemplo: alacenas, mesada y anafe.">
+          <img src="promo/interior-1a-persona.webp" srcset="promo/interior-1a-persona-600.webp 600w, promo/interior-1a-persona.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Vista en primera persona dentro de la cocina de la casa de ejemplo: alacenas, mesada y anafe.">
           <div class="body">
             <h3>Recorrido 3D y vistas</h3>
             <p>Entrás a cada ambiente y mirás alrededor como si estuvieras parado ahí.</p>
@@ -1489,6 +1503,7 @@
                 <li>Cámara orbital, 1ª persona 360° y caminata con teclado o con el dedo.</li>
                 <li>Clic en cualquier elemento: ficha con ancho, alto, profundidad y nivel.</li>
                 <li>Paredes sólidas, transparentes u ocultas; techo y etiquetas a elección.</li>
+                <li>Con un visor de realidad virtual, la caminás a escala real: los muros y las ventanas te frenan como en la casa (plan Premium).</li>
               </ul>
             </details>
           </div>
@@ -1496,7 +1511,7 @@
         <article class="feat">
           <div class="renders">
             <img src="promo/render-estar.webp" width="800" height="597" loading="lazy" decoding="async" alt="Render del estar: muro de TV en madera, sofá y split en la pared.">
-            <img src="promo/render-comedor-noche.webp" width="800" height="597" loading="lazy" decoding="async" alt="Render nocturno del comedor con la mesa para ocho y el colgante encendido.">
+            <img src="promo/render-comedor-noche.webp" width="800" height="597" loading="lazy" decoding="async" alt="Render nocturno del comedor con la mesa y el colgante encendido.">
             <img src="promo/render-quincho-noche.webp" width="800" height="597" loading="lazy" decoding="async" alt="Render del quincho al atardecer con el asador encendido y vista a las sierras.">
           </div>
           <div class="body">
@@ -1561,7 +1576,7 @@
       <p class="aviso"><strong>Estimaciones orientativas, no un proyecto.</strong> Todo lo técnico del visor (eléctrica, agua y sanitaria, calefacción, clima, solar, red, seguridad, medidas y consumos) es siempre una estimación: puede tener errores u omisiones, no es un proyecto ni un cálculo certificado y no reemplaza a profesionales matriculados ni las aprobaciones municipales o de las empresas de servicios. No construyas, compres ni contrates nada en base a esto sin que un profesional lo verifique. <a href="#aviso">Leé el aviso legal completo</a>.</p>
       <div class="feats">
         <article class="feat">
-          <img src="promo/electrica.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Plano eléctrico sobre la planta: tableros, tomas, llaves y circuitos de aire marcados en cada ambiente, con el panel de capas y el cuadro de circuitos.">
+          <img src="promo/electrica.webp" srcset="promo/electrica-600.webp 600w, promo/electrica.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Plano eléctrico sobre la planta: tableros, tomas, llaves y circuitos de aire marcados en cada ambiente, con el panel de capas y el cuadro de circuitos.">
           <div class="body">
             <h3>Plano eléctrico</h3>
             <p>Todas las bocas de tu casa, cada una en su lugar, con su altura, su uso y el circuito propuesto; lo que queda por definir con el electricista, marcado.</p>
@@ -1573,10 +1588,11 @@
                 <li>Vista de alturas en 3D: cada boca a su altura real sobre el piso.</li>
               </ul>
             </details>
+            <p class="demo-link"><a href="demo.html?view=eyJwb3MiOlstMC4wMDk5OTk5OTk5OTk5OTgwMSwzOCwwLjQ4NTQ5OTk5OTk5OTc1Mjg1XSwidGFyZ2V0IjpbLTAuMDA5OTk5OTk5OTk5OTk5Nzg3LDAsLTAuMDE0NDk5OTk5OTk5OTk4MTgxXSwibmF2TW9kZSI6Im9yYml0IiwiaG91ciI6MTUuNSwic2Vhc29uIjoiZXF1aW5veCIsIndhbGxNb2RlIjoic29saWQiLCJsaWdodFN0YXRlIjp7Im92ZXJyaWRlIjpudWxsLCJ0b25lIjoid2FybSIsInpvbmVzIjp7ImVzdGFyIjp0cnVlLCJjb21lZG9yIjp0cnVlLCJjb2NpbmEiOnRydWUsImxhdmFkZXJvIjp0cnVlLCJwYXNpbGxvIjp0cnVlLCJiYW5vX3NlcnYiOnRydWUsIm9maWNpbmExIjp0cnVlLCJvZmljaW5hMiI6dHJ1ZSwiZG9ybWl0b3JpbyI6dHJ1ZSwidmVzdGlkb3IiOnRydWUsImJhbm9fcHBhbCI6dHJ1ZSwicXVpbmNobyI6dHJ1ZSwiY29jaGVyYSI6dHJ1ZSwiZGVjayI6dHJ1ZSwiZmFjaGFkYSI6dHJ1ZSwicmFtcGEiOnRydWUsImphcmRpbiI6dHJ1ZSwiYmFycmlvIjp0cnVlfX0sImtlZXAiOnsic2VnQ2FtTW9kZSI6ImV4dCJ9LCJyZWFsIjp0cnVlLCJocSI6ZmFsc2UsInJvb2YiOnRydWUsInRhZ3MiOmZhbHNlLCJyb29tVGFncyI6dHJ1ZSwibmlnaHQiOmZhbHNlLCJwdlNob3ciOnRydWUsImxheWVyIjoiZWxlY0h1ZCJ9">Verlo en la demo<span class="vh">: plano eléctrico</span> <span aria-hidden="true">›</span></a></p>
           </div>
         </article>
         <article class="feat">
-          <img src="promo/sanitaria.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Plano sanitario en 3D: agua fría y caliente, cloaca, ventilaciones, pluvial y los circuitos de la losa radiante dibujados sobre la casa.">
+          <img src="promo/sanitaria.webp" srcset="promo/sanitaria-600.webp 600w, promo/sanitaria.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Plano sanitario en 3D: agua fría y caliente, cloaca, ventilaciones, pluvial y los circuitos de la losa radiante dibujados sobre la casa.">
           <div class="body">
             <h3>Agua, sanitaria y losa radiante</h3>
             <p>Agua, cloaca, pluvial y calefacción por losa radiante dibujados en 3D, con chequeos orientativos.</p>
@@ -1589,10 +1605,11 @@
                 <li>Losa radiante: los circuitos de cada ambiente, los colectores y la caldera.</li>
               </ul>
             </details>
+            <p class="demo-link"><a href="demo.html?view=eyJwb3MiOlstMS4wMDk5OTk5OTk5OTk5OTgsMzkuNSwxLjY4NTUwMDAwMDAwMDMwMDZdLCJ0YXJnZXQiOlstMS4wMDk5OTk5OTk5OTk5OTk4LDAsMS4xODU1MDAwMDAwMDAwMDEzXSwibmF2TW9kZSI6Im9yYml0IiwiaG91ciI6MTUuNSwic2Vhc29uIjoiZXF1aW5veCIsIndhbGxNb2RlIjoic29saWQiLCJsaWdodFN0YXRlIjp7Im92ZXJyaWRlIjpudWxsLCJ0b25lIjoid2FybSIsInpvbmVzIjp7ImVzdGFyIjp0cnVlLCJjb21lZG9yIjp0cnVlLCJjb2NpbmEiOnRydWUsImxhdmFkZXJvIjp0cnVlLCJwYXNpbGxvIjp0cnVlLCJiYW5vX3NlcnYiOnRydWUsIm9maWNpbmExIjp0cnVlLCJvZmljaW5hMiI6dHJ1ZSwiZG9ybWl0b3JpbyI6dHJ1ZSwidmVzdGlkb3IiOnRydWUsImJhbm9fcHBhbCI6dHJ1ZSwicXVpbmNobyI6dHJ1ZSwiY29jaGVyYSI6dHJ1ZSwiZGVjayI6dHJ1ZSwiZmFjaGFkYSI6dHJ1ZSwicmFtcGEiOnRydWUsImphcmRpbiI6dHJ1ZSwiYmFycmlvIjp0cnVlfX0sImtlZXAiOnsic2VnQ2FtTW9kZSI6ImV4dCJ9LCJyZWFsIjp0cnVlLCJocSI6ZmFsc2UsInJvb2YiOnRydWUsInRhZ3MiOmZhbHNlLCJyb29tVGFncyI6dHJ1ZSwibmlnaHQiOmZhbHNlLCJwdlNob3ciOnRydWUsImxheWVyIjoiYWd1YUh1ZCJ9">Verlo en la demo<span class="vh">: agua, sanitaria y losa radiante</span> <span aria-hidden="true">›</span></a></p>
           </div>
         </article>
         <article class="feat">
-          <img src="promo/red-wifi.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Plano de red y Wi-Fi sobre la planta: puntos de red, recorrido de las cañerías, router en una oficina y mapa de cobertura Wi-Fi en colores.">
+          <img src="promo/red-wifi.webp" srcset="promo/red-wifi-600.webp 600w, promo/red-wifi.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Plano de red y Wi-Fi sobre la planta: puntos de red, recorrido de las cañerías, router en una oficina y mapa de cobertura Wi-Fi en colores.">
           <div class="body">
             <h3>Red y Wi-Fi</h3>
             <p>Un plano aparte para la red: los puntos de red de tu casa y una ubicación propuesta para el router, con la cobertura que daría.</p>
@@ -1604,10 +1621,11 @@
                 <li>Con o sin un segundo punto de acceso, para comparar la señal.</li>
               </ul>
             </details>
+            <p class="demo-link"><a href="demo.html?view=eyJwb3MiOlstMC4wMDk5OTk5OTk5OTk5OTgwMSwzOCwwLjQ4NTQ5OTk5OTk5OTc1Mjg1XSwidGFyZ2V0IjpbLTAuMDA5OTk5OTk5OTk5OTk5Nzg3LDAsLTAuMDE0NDk5OTk5OTk5OTk4MTgxXSwibmF2TW9kZSI6Im9yYml0IiwiaG91ciI6MTUuNSwic2Vhc29uIjoiZXF1aW5veCIsIndhbGxNb2RlIjoic29saWQiLCJsaWdodFN0YXRlIjp7Im92ZXJyaWRlIjpudWxsLCJ0b25lIjoid2FybSIsInpvbmVzIjp7ImVzdGFyIjp0cnVlLCJjb21lZG9yIjp0cnVlLCJjb2NpbmEiOnRydWUsImxhdmFkZXJvIjp0cnVlLCJwYXNpbGxvIjp0cnVlLCJiYW5vX3NlcnYiOnRydWUsIm9maWNpbmExIjp0cnVlLCJvZmljaW5hMiI6dHJ1ZSwiZG9ybWl0b3JpbyI6dHJ1ZSwidmVzdGlkb3IiOnRydWUsImJhbm9fcHBhbCI6dHJ1ZSwicXVpbmNobyI6dHJ1ZSwiY29jaGVyYSI6dHJ1ZSwiZGVjayI6dHJ1ZSwiZmFjaGFkYSI6dHJ1ZSwicmFtcGEiOnRydWUsImphcmRpbiI6dHJ1ZSwiYmFycmlvIjp0cnVlfX0sImtlZXAiOnsic2VnQ2FtTW9kZSI6ImV4dCJ9LCJyZWFsIjp0cnVlLCJocSI6ZmFsc2UsInJvb2YiOnRydWUsInRhZ3MiOmZhbHNlLCJyb29tVGFncyI6dHJ1ZSwibmlnaHQiOmZhbHNlLCJwdlNob3ciOnRydWUsImxheWVyIjoicmVkSHVkIn0%3D">Verlo en la demo<span class="vh">: red y Wi-Fi</span> <span aria-hidden="true">›</span></a></p>
           </div>
         </article>
         <article class="feat">
-          <img src="promo/seguridad.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Plano de seguridad sobre la planta: cámaras con su campo de visión dibujado en el terreno, la franja alrededor de la casa y el panel con las capas de alarma y detectores.">
+          <img src="promo/seguridad.webp" srcset="promo/seguridad-600.webp 600w, promo/seguridad.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Plano de seguridad sobre la planta: cámaras con su campo de visión dibujado en el terreno, la franja alrededor de la casa y el panel con las capas de alarma y detectores.">
           <div class="body">
             <h3>Seguridad: cámaras y alarma</h3>
             <p>Una propuesta de cámaras, alarma y detectores de humo sobre tu casa, con lo que vería cada cámara dibujado en el terreno.</p>
@@ -1622,10 +1640,11 @@
               </ul>
             </details>
             <p>Es una propuesta para conversar: no reemplaza a un instalador de seguridad habilitado ni lo que pida tu aseguradora, y no garantiza detectar todo.</p>
+            <p class="demo-link"><a href="demo.html?view=eyJwb3MiOlstMC4wMDk5OTk5OTk5OTk5OTgwMSwzOCwwLjQ4NTQ5OTk5OTk5OTc1Mjg1XSwidGFyZ2V0IjpbLTAuMDA5OTk5OTk5OTk5OTk5Nzg3LDAsLTAuMDE0NDk5OTk5OTk5OTk4MTgxXSwibmF2TW9kZSI6Im9yYml0IiwiaG91ciI6MTUuNSwic2Vhc29uIjoiZXF1aW5veCIsIndhbGxNb2RlIjoic29saWQiLCJsaWdodFN0YXRlIjp7Im92ZXJyaWRlIjpudWxsLCJ0b25lIjoid2FybSIsInpvbmVzIjp7ImVzdGFyIjp0cnVlLCJjb21lZG9yIjp0cnVlLCJjb2NpbmEiOnRydWUsImxhdmFkZXJvIjp0cnVlLCJwYXNpbGxvIjp0cnVlLCJiYW5vX3NlcnYiOnRydWUsIm9maWNpbmExIjp0cnVlLCJvZmljaW5hMiI6dHJ1ZSwiZG9ybWl0b3JpbyI6dHJ1ZSwidmVzdGlkb3IiOnRydWUsImJhbm9fcHBhbCI6dHJ1ZSwicXVpbmNobyI6dHJ1ZSwiY29jaGVyYSI6dHJ1ZSwiZGVjayI6dHJ1ZSwiZmFjaGFkYSI6dHJ1ZSwicmFtcGEiOnRydWUsImphcmRpbiI6dHJ1ZSwiYmFycmlvIjp0cnVlfX0sImtlZXAiOnsic2VnQ2FtTW9kZSI6ImV4dCJ9LCJyZWFsIjp0cnVlLCJocSI6ZmFsc2UsInJvb2YiOnRydWUsInRhZ3MiOmZhbHNlLCJyb29tVGFncyI6dHJ1ZSwibmlnaHQiOmZhbHNlLCJwdlNob3ciOnRydWUsImxheWVyIjoic2VnSHVkIn0%3D">Verlo en la demo<span class="vh">: seguridad</span> <span aria-hidden="true">›</span></a></p>
           </div>
         </article>
         <article class="feat">
-          <img src="promo/clima.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Simulación térmica: mapa de temperaturas sobre el piso de cada ambiente, flujo de los aires y panel de control de los splits.">
+          <img src="promo/clima.webp" srcset="promo/clima-600.webp 600w, promo/clima.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Simulación térmica: mapa de temperaturas sobre el piso de cada ambiente, flujo de los aires y panel de control de los splits.">
           <div class="body">
             <h3>Clima: aires acondicionados y ventiladores</h3>
             <p>La temperatura de cada ambiente, a la hora que elijas, en verano o en invierno, con mapa de colores, flujo de aire y el efecto de abrir o cerrar puertas.</p>
@@ -1638,10 +1657,11 @@
                 <li>Invierno: la calefacción de tu casa (por ejemplo, losa radiante), con una estimación de la potencia necesaria.</li>
               </ul>
             </details>
+            <p class="demo-link"><a href="demo.html?view=eyJwb3MiOlstMTkuNjMxOTU0MTI5MjMzODA0LDE2LjExNDM0OTg2NTAxOTMxLDE5LjM4NDU5NjEwODA0NDk3OF0sInRhcmdldCI6Wy0yLjA1MjY2MzM2NzM5NDU1MDIsNy40MTYyMDM0ODQ2Mjc1NDVlLTE3LC0xLjcxMDU1MjgwNjE2MjEyNTFdLCJuYXZNb2RlIjoib3JiaXQiLCJob3VyIjoxNS41LCJzZWFzb24iOiJlcXVpbm94Iiwid2FsbE1vZGUiOiJzb2xpZCIsImxpZ2h0U3RhdGUiOnsib3ZlcnJpZGUiOm51bGwsInRvbmUiOiJ3YXJtIiwiem9uZXMiOnsiZXN0YXIiOnRydWUsImNvbWVkb3IiOnRydWUsImNvY2luYSI6dHJ1ZSwibGF2YWRlcm8iOnRydWUsInBhc2lsbG8iOnRydWUsImJhbm9fc2VydiI6dHJ1ZSwib2ZpY2luYTEiOnRydWUsIm9maWNpbmEyIjp0cnVlLCJkb3JtaXRvcmlvIjp0cnVlLCJ2ZXN0aWRvciI6dHJ1ZSwiYmFub19wcGFsIjp0cnVlLCJxdWluY2hvIjp0cnVlLCJjb2NoZXJhIjp0cnVlLCJkZWNrIjp0cnVlLCJmYWNoYWRhIjp0cnVlLCJyYW1wYSI6dHJ1ZSwiamFyZGluIjp0cnVlLCJiYXJyaW8iOnRydWV9fSwia2VlcCI6eyJzZWdDYW1Nb2RlIjoiZXh0In0sInJlYWwiOnRydWUsImhxIjpmYWxzZSwicm9vZiI6dHJ1ZSwidGFncyI6ZmFsc2UsInJvb21UYWdzIjp0cnVlLCJuaWdodCI6ZmFsc2UsInB2U2hvdyI6dHJ1ZSwibGF5ZXIiOiJodmFjSHVkIn0%3D">Verlo en la demo<span class="vh">: clima</span> <span aria-hidden="true">›</span></a></p>
           </div>
         </article>
         <article class="feat">
-          <img src="promo/solar.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Paneles solares sobre el techo y el panel de energía solar con generación, consumo y gráfico mes a mes.">
+          <img src="promo/solar.webp" srcset="promo/solar-600.webp 600w, promo/solar.webp 1200w" sizes="(min-width: 1062px) 367px, (min-width: 712px) calc(50vw - 26px), calc(100vw - 32px)" width="1200" height="750" loading="lazy" decoding="async" alt="Paneles solares sobre el techo y el panel de energía solar con los equipos propuestos, la cantidad de paneles a comparar y la generación del momento.">
           <div class="body">
             <h3>Energía solar</h3>
             <p>Paneles sobre tu techo real, con sus sombras y números estimados.</p>
@@ -1654,6 +1674,7 @@
                 <li>Qué parte del consumo cubrirían los paneles y cuánta energía se aprovecha, con los supuestos a la vista.</li>
               </ul>
             </details>
+            <p class="demo-link"><a href="demo.html?view=eyJwb3MiOls2Ljk5MDAwMDAwMDAwMDAwMywxMy41LC0xNy4zMTQ1XSwidGFyZ2V0IjpbMC40OTAwMDAwMDAwMDAwMDAxNiwzLjM5OTk5OTk5OTk5OTk5OTUsLTYuMzE0NDk5OTk5OTk5OTk5XSwibmF2TW9kZSI6Im9yYml0IiwiaG91ciI6MTUuNSwic2Vhc29uIjoiZXF1aW5veCIsIndhbGxNb2RlIjoic29saWQiLCJsaWdodFN0YXRlIjp7Im92ZXJyaWRlIjpudWxsLCJ0b25lIjoid2FybSIsInpvbmVzIjp7ImVzdGFyIjp0cnVlLCJjb21lZG9yIjp0cnVlLCJjb2NpbmEiOnRydWUsImxhdmFkZXJvIjp0cnVlLCJwYXNpbGxvIjp0cnVlLCJiYW5vX3NlcnYiOnRydWUsIm9maWNpbmExIjp0cnVlLCJvZmljaW5hMiI6dHJ1ZSwiZG9ybWl0b3JpbyI6dHJ1ZSwidmVzdGlkb3IiOnRydWUsImJhbm9fcHBhbCI6dHJ1ZSwicXVpbmNobyI6dHJ1ZSwiY29jaGVyYSI6dHJ1ZSwiZGVjayI6dHJ1ZSwiZmFjaGFkYSI6dHJ1ZSwicmFtcGEiOnRydWUsImphcmRpbiI6dHJ1ZSwiYmFycmlvIjp0cnVlfX0sImtlZXAiOnsic2VnQ2FtTW9kZSI6ImV4dCJ9LCJyZWFsIjp0cnVlLCJocSI6ZmFsc2UsInJvb2YiOnRydWUsInRhZ3MiOmZhbHNlLCJyb29tVGFncyI6dHJ1ZSwibmlnaHQiOmZhbHNlLCJwdlNob3ciOnRydWUsImxheWVyIjoic29sYXJIdWQifQ%3D%3D">Verlo en la demo<span class="vh">: energía solar</span> <span aria-hidden="true">›</span></a></p>
           </div>
         </article>
       </div>
@@ -1682,6 +1703,7 @@
             <li>Aires acondicionados y ventiladores.</li>
             <li>Recomendaciones: qué revisar con tus profesionales, para imprimir o guardar en PDF.</li>
             <li>Video del recorrido, con las capas técnicas.</li>
+            <li>Recorrido con visor de realidad virtual, a escala real.</li>
           </ul>
         </div>
         <div class="plan">
@@ -1730,7 +1752,8 @@
             <tr><th scope="row">Galería de imágenes realistas</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
             <tr><th scope="row">Puertas que abren, con su barrido y aviso si chocan con un mueble</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
             <tr><th scope="row">Recorrido en primera persona</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
-                      </tbody>
+            <tr><th scope="row">Recorrido con visor de realidad virtual, a escala real</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
+          </tbody>
           <tbody>
             <tr><th colspan="4" scope="rowgroup">Capas técnicas orientativas</th></tr>
             <tr><th scope="row">Plano eléctrico</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
@@ -1811,7 +1834,7 @@
               <h4>Recomendable (mejora el resultado)</h4>
               <ul>
                 <li><strong>Relevamiento topográfico</strong> o plano de mensura con curvas de nivel o cotas del terreno. Lo ideal es el archivo del agrimensor en DWG o DXF, con los puntos y sus niveles; también sirve en PDF vectorial.</li>
-                <li><strong>Modelo de SketchUp (SKP)</strong>, si existe: referencia de volúmenes, alturas y terminaciones.</li>
+                <li><strong>Modelo 3D del proyecto</strong>, si existe (el archivo del programa de diseño): referencia de volúmenes, alturas y terminaciones.</li>
                 <li><strong>Fotos del terreno y del entorno</strong> (JPG o PNG): frente, fondo, laterales y las vistas que te importan.</li>
                 <li><strong>Una foto aérea o captura del mapa</strong> con las esquinas del lote marcadas, si querés el entorno real: calle, casas vecinas y árboles.</li>
                 <li><strong>Exterior:</strong> revestimientos de fachada, color de las carpinterías, tipo de cubierta, veredas y solados.</li>
@@ -1904,8 +1927,8 @@
           <p>Sí, es cuando más sirve: se arma con los planos, así que podés revisar el sol, las medidas, las instalaciones y el clima mientras cambiar algo todavía es fácil.</p>
         </details>
         <details>
-          <summary>¿Funciona en iPhone?</summary>
-          <p>El visor es una página web, no una aplicación: usa WebGL, la tecnología 3D que traen los navegadores actuales, también los del iPhone, y no depende de una tienda de aplicaciones. Antes de contratar, abrí la demo en tu iPhone: es el mismo visor que recibirías.</p>
+          <summary>¿Funciona en cualquier celular?</summary>
+          <p>El visor es una página web, no una aplicación: usa WebGL, la tecnología 3D que traen los navegadores actuales de celulares, tablets y computadoras, y no depende de una tienda de aplicaciones. Antes de contratar, abrí la demo en tu celular: es el mismo visor que recibirías.</p>
         </details>
         <details>
           <summary>¿Sirve para una casa que ya existe o para una reforma?</summary>
@@ -1941,7 +1964,7 @@
         </details>
         <details>
           <summary>¿Qué plan me conviene?</summary>
-          <p>Base alcanza para ver la casa en el terreno, el sol y las medidas. Plus suma lo que más se disfruta: los interiores, las imágenes realistas y el recorrido. Premium agrega las capas técnicas, para conversar las instalaciones con tus profesionales antes de la obra, y el video del recorrido. Cada plan incluye todo lo del anterior.</p>
+          <p>Base alcanza para ver la casa en el terreno, el sol y las medidas. Plus suma lo que más se disfruta: los interiores, las imágenes realistas y el recorrido. Premium agrega las capas técnicas, para conversar las instalaciones con tus profesionales antes de la obra, el video del recorrido y el recorrido con visor de realidad virtual. Cada plan incluye todo lo del anterior.</p>
         </details>
       </div>
     </div>
