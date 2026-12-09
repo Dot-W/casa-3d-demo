@@ -11,18 +11,19 @@
 <meta name="description" content="Mucho más que un plano: tu casa en 3D en su terreno, con sol real, imágenes realistas, recorrido, medidas y capas técnicas. Se abre con un link. Tres planes.">
 <link rel="icon" type="image/png" href="promo/favicon.png">
 <link rel="apple-touch-icon" href="promo/favicon.png">
-<!-- Link preview (WhatsApp, Facebook, X). Once the site has its domain: add og:url and make og:image / twitter:image absolute
-     (https://dominio/promo/og.jpg): WhatsApp does not resolve relative image paths. -->
+<link rel="canonical" href="https://dot-w.github.io/casa-3d-demo/servicio.html">
+<!-- Link preview (WhatsApp, Facebook, X): og:image / twitter:image are absolute (WhatsApp does not resolve relative image paths). -->
+<meta property="og:url" content="https://dot-w.github.io/casa-3d-demo/servicio.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Tu casa en 3D, antes de construirla">
 <meta property="og:description" content="Mucho más que un plano: tu casa en 3D sobre su terreno, con sol real, imágenes realistas de cada ambiente, recorrido, medidas y capas técnicas orientativas. Se abre con un link.">
-<meta property="og:image" content="promo/og.jpg">
+<meta property="og:image" content="https://dot-w.github.io/casa-3d-demo/promo/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Imagen realista del estar de una casa de ejemplo y, en un recuadro, la misma casa en el visor 3D vista desde arriba.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="promo/og.jpg">
+<meta name="twitter:image" content="https://dot-w.github.io/casa-3d-demo/promo/og.jpg">
 <style>
   :root {
     color-scheme: light;
@@ -66,7 +67,7 @@
   @media (min-width: 1060px) { :root { --header-h: 61px; } }
 
   *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }   /* focus and anchors land below the sticky header */
   body {
     margin: 0;
     background: var(--bg);
@@ -108,7 +109,7 @@
   p, li, figcaption, .steps span, .note, .aviso, footer .wrap > span {
     text-wrap: pretty;
   }
-  section[id], details[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
+  section[id], details[id] { scroll-margin-top: 18px; }
 
   .wrap { width: min(1140px, 100% - 32px); margin-inline: auto; }
   .skip {
@@ -231,7 +232,7 @@
     margin: 0;
     padding: 0;
     list-style: none;
-    font-size: 11.5px;
+    font-size: 11px;
     letter-spacing: -.015em;
     overflow-x: auto;
     scrollbar-width: none;
@@ -244,8 +245,8 @@
     align-items: center;
     justify-content: center;
     min-height: 44px;
-    min-width: 44px;
-    padding: 0 4px;
+    min-width: 40px;
+    padding: 0 2px;
     border-radius: 999px;
     color: #e2def2;
     font-weight: 550;
@@ -272,8 +273,8 @@
   .top nav a:focus-visible { outline-offset: -3px; }
   .top nav a .wide { margin-left: .28em; }
   .top nav a[href="demo.html"] {
-    padding: 0 7px;
-    margin-inline: 1px;
+    padding: 0 5px;
+    margin-inline: 0;
     color: #ffd45c;
     font-weight: 700;
   }
@@ -292,8 +293,8 @@
   }
   @media (min-width: 400px) {
     .top nav ul { gap: 1px; font-size: 13px; letter-spacing: 0; }
-    .top nav a { padding: 0 7px; }
-    .top nav a[href="demo.html"] { padding: 0 11px; margin-inline: 2px; }
+    .top nav a { padding: 0 5px; }
+    .top nav a[href="demo.html"] { padding: 0 9px; margin-inline: 2px; }
   }
   @media (min-width: 520px) {
     .top nav ul { gap: 4px; font-size: 14px; }
@@ -734,10 +735,10 @@
   .gallery figure:hover::after { opacity: .88; }
   .gallery figure:first-child { grid-column: span 2; grid-row: span 2; }
   .gallery a { display: block; height: 100%; }
-  .gallery a:focus-visible {
-    outline: 3px solid var(--orange);
-    outline-offset: -3px;
-    border-radius: var(--radius-md);
+  /* the ring goes on the figure: the link's own outline sits under the picture */
+  .gallery figure:has(a:focus-visible) {
+    outline: 3px solid var(--navy);
+    outline-offset: 3px;
   }
   .gallery img {
     width: 100%;
@@ -1648,6 +1649,8 @@
         animation-timeline: view();
         animation-range: entry 0% entry 90%;
       }
+      /* a link's target lands where it is drawn: its reveal offset would eat its scroll margin */
+      .faq details:target { animation: none; }
 
       /* Fade only on .tabla so sticky thead never hits a transform containing block */
       .tabla {
@@ -1692,9 +1695,14 @@
   }
 
   @media print {
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }   /* the light text needs its dark bands */
     *, *::before, *::after {
       animation: none !important;
       opacity: 1 !important;
+    }
+    .top, .tabla thead th { position: static; }
+    @supports selector(::details-content) {
+      details::details-content { content-visibility: visible !important; block-size: auto !important; }   /* closed answers print too */
     }
   }
 </style>
@@ -1805,7 +1813,7 @@
         <figure><a href="renders/render-vestidor-1200.webp"><img src="renders/render-vestidor-900.webp" width="900" height="672" loading="lazy" decoding="async" alt="Imagen realista del vestidor: placares con puertas de vidrio e iluminación interior a ambos lados."></a><figcaption>Vestidor</figcaption></figure>
         <figure><a href="renders/render-lavadero-2-1200.webp"><img src="renders/render-lavadero-2-900.webp" width="900" height="672" loading="lazy" decoding="async" alt="Imagen realista del lavadero: mesada con bacha, lavarropas y tender."></a><figcaption>Lavadero</figcaption></figure>
         <figure><a href="renders/render-quincho-2-1200.webp"><img src="renders/render-quincho-2-900.webp" width="900" height="672" loading="lazy" decoding="async" alt="Imagen realista del quincho de día: mesa, asador y ventanal con vista a las sierras."></a><figcaption>Quincho</figcaption></figure>
-        <figure><a href="renders/render-quincho-3-1200.webp"><img src="renders/render-quincho-3-900.webp" width="900" height="672" loading="lazy" decoding="async" alt="Imagen realista del quincho de noche: barra, asador encendido y vista abierta al paisaje."></a><figcaption>Quincho de noche</figcaption></figure>
+        <figure><a href="renders/render-quincho-3-demo-1200.webp"><img src="renders/render-quincho-3-demo-900.webp" width="900" height="672" loading="lazy" decoding="async" alt="Imagen realista del quincho de noche: barra, asador encendido y vista abierta al paisaje."></a><figcaption>Quincho de noche</figcaption></figure>
       </div>
       <p class="note">Las imágenes son ilustrativas: muebles, colores y terminaciones son una propuesta de diseño y pueden diferir de la obra. En la <a href="demo.html">demo</a> está la galería completa, y desde cada imagen se salta a ese ambiente en 3D.</p>
     </div>
@@ -1919,7 +1927,7 @@
         </article>
         <div class="pair">
         <article class="feat wide">
-          <video class="phone" controls muted playsinline preload="none" poster="promo/tour-poster.jpg" width="720" height="1280" aria-label="Video del recorrido automático de la casa de ejemplo, con los textos en pantalla.">
+          <video class="phone" controls muted playsinline preload="none" poster="promo/tour-poster.webp" width="720" height="1280" aria-label="Video del recorrido automático de la casa de ejemplo, con los textos en pantalla.">
             <source src="promo/tour.mp4" type="video/mp4">
             <a href="promo/tour.mp4">Ver el video del recorrido (MP4)</a>
           </video>
@@ -1931,7 +1939,7 @@
               <ul>
                 <li>Imágenes de día y de noche, caminata por adentro, sol, instalaciones, seguridad, clima, energía solar y lo que conviene revisar, en una sola pasada.</li>
                 <li>Versión horizontal y versiones verticales para redes.</li>
-                <li>Video MP4 listo para mandar, con los textos ya incluidos en la imagen. Muestra las capas técnicas: va con el plan Premium.</li>
+                <li>Video MP4 listo para mandar, con los textos ya incluidos en la imagen. Va desde el plan Plus; con Premium muestra también las capas técnicas.</li>
               </ul>
             </details>
           </div>
@@ -1960,7 +1968,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="capas-t">Las capas técnicas</h2>
-        <p>Lo que casi nunca se ve antes de la obra: las instalaciones de tu casa dibujadas sobre el 3D, una capa por vez, con una ficha por elemento y los supuestos a la vista.</p>
+        <p>Lo que casi nunca se ve antes de la obra: las instalaciones de tu casa dibujadas sobre el 3D, una capa por vez, con una ficha por elemento, los supuestos a la vista y, en cada panel, con qué datos y normas se calcula.</p>
       </div>
       <p class="aviso"><strong>Estimaciones orientativas, no un proyecto.</strong> Todo lo técnico del visor (eléctrica, agua y sanitaria, calefacción, clima, solar, red, seguridad, medidas y consumos) es siempre una estimación: puede tener errores u omisiones, no es un proyecto ni un cálculo certificado y no reemplaza a profesionales matriculados ni las aprobaciones municipales o de las empresas de servicios. No construyas, compres ni contrates nada en base a esto sin que un profesional lo verifique. <a href="#aviso">Leé el aviso legal completo</a>.</p>
       <div class="feats">
@@ -2074,7 +2082,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="planes-t">Tres planes</h2>
-        <p>Premium incluye todo lo de Plus, y Plus incluye todo lo de Base. El precio depende del plan y de tu casa.</p>
+        <p>Premium incluye todo lo de Plus, y Plus incluye todo lo de Base. El precio depende del plan y de tu casa. En la demo, cada capa dice en qué plan viene.</p>
       </div>
       <div class="plans">
         <div class="plan top-plan">
@@ -2104,6 +2112,7 @@
             <li>Interiores amueblados.</li>
             <li>Imágenes realistas de cada ambiente.</li>
             <li>Recorrido en primera persona.</li>
+            <li>Recorrido automático y video del recorrido.</li>
             <li>Puertas que abren, con su barrido y aviso si chocan con un mueble.</li>
           </ul>
         </div>
@@ -2141,6 +2150,7 @@
             <tr><th scope="row">Galería de imágenes realistas</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
             <tr><th scope="row">Puertas que abren, con su barrido y aviso si chocan con un mueble</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
             <tr><th scope="row">Recorrido en primera persona</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
+            <tr><th scope="row">Recorrido automático y video del recorrido</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
             <tr><th scope="row">Recorrido con visor de realidad virtual, a escala real</th><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td class="no"><span aria-hidden="true">–</span><span class="vh">No incluido</span></td><td><span aria-hidden="true">✓</span><span class="vh">Incluido</span></td></tr>
           </tbody>
           <tbody>
@@ -2343,7 +2353,7 @@
           <summary>¿Puedo compartir el visor?</summary>
           <p>Sí: es un link, así que lo podés mandar a quien quieras y abrirlo en cualquier dispositivo.</p>
         </details>
-        <details id="privacidad">
+        <details id="privacidad" open>
           <summary>¿Qué pasa con mis planos y mis datos?</summary>
           <p>Se usan solo para armar tu visor y no se comparten con terceros. Tu visor se abre con un link, y vos decidís a quién se lo pasás. La demo de esta página es una casa real, publicada sin nombres, dirección ni datos personales.</p>
         </details>
@@ -2353,7 +2363,7 @@
         </details>
         <details>
           <summary>¿Qué plan me conviene?</summary>
-          <p>Base alcanza para ver la casa en el terreno, el sol y las medidas. Plus suma lo que más se disfruta: los interiores, las imágenes realistas y el recorrido. Premium agrega las capas técnicas, para conversar las instalaciones con tus profesionales antes de la obra, el video del recorrido y el recorrido con visor de realidad virtual. Cada plan incluye todo lo del anterior.</p>
+          <p>Base alcanza para ver la casa en el terreno, el sol y las medidas. Plus suma lo que más se disfruta: los interiores, las imágenes realistas y el recorrido. Premium agrega las capas técnicas, para conversar las instalaciones con tus profesionales antes de la obra, el video con esas capas y el recorrido con visor de realidad virtual. Cada plan incluye todo lo del anterior.</p>
         </details>
       </div>
     </div>
